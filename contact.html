@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+  <h2>Contact</h2>
+
+  <form onsubmit="kirimPesan(event)">
+    <input type="text" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Pesan" required></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+
+  <p id="notif"></p>
+</section>
+
+<script>
+function kirimPesan(event) {
+  event.preventDefault();
+  document.getElementById("notif").innerText = "Pesan berhasil dikirim!";
+  event.target.reset();
+}
+</script>
+
+</body>
+</html>
